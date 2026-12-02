@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-01T01:55:34.014586+02:00",
-  "date": "1.12.",
+  "fetchedAt": "2026-12-02T05:17:10.183902+02:00",
+  "date": "2.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Kookoksinen tom yam -keitto",
+        "name": "Paahteinen tahinilla maustettu munakoiso-paprikakeitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Rapea kalafilee, höyrytetyt tillivoiperunat ja tartarkastike",
+        "name": "Southparkin chilihodari, tuore kurkkurelissi ja cheddarkastike, tarjoillaan ranskalaisten kanssa",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Rapea tofufilee, höyrytetyt tillivoiperunat ja tartarkastiketta",
+        "name": "Southparkin vegechilihodari, tuore kurkkurelissi ja cheddarkastiketta, tarjoillaan ranskalaisten kanssa",
         "price": "14,90€",
         "tags": [
           "V"
@@ -49,13 +49,13 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Naudanlihapata rusinoilla",
+        "name": "Kanatagine",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Tahini-kukkakaalia g ve",
-        "price": "14,50€",
+        "name": "Tagine ve",
+        "price": "",
         "tags": []
       }
     ],
@@ -160,12 +160,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Silakkapihvit, tartarkastiketta ja perunamuusial",
+        "name": "Hinta:  Uunisei sitruunaisella kuorrutteella ja perunamuusial",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Hirvigrilleri, hapankaalia ja perunamuusiagl",
+        "name": "Hinta:  Broileria vuohenjuustokastikkeella ja ranskanperunoillagl",
         "price": "14,00€",
         "tags": []
       },
