@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-02T10:30:27.500783+02:00",
-  "date": "2.12.",
+  "fetchedAt": "2026-12-03T09:59:10.135777+02:00",
+  "date": "3.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Paahteinen tahinilla maustettu munakoiso-paprikakeitto",
+        "name": "Perinteinen hernekeitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Southparkin chilihodari, tuore kurkkurelissi ja cheddarkastike, tarjoillaan ranskalaisten kanssa",
+        "name": "Paistettua yrttikanaa ja munakoiso-fetagratiinia sekä jogurttikastiketta",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Southparkin vegechilihodari, tuore kurkkurelissi ja cheddarkastiketta, tarjoillaan ranskalaisten kanssa",
+        "name": "Yrttimarinoitua vegekebabia ja munakoiso-fetagratiinia sekä jogurttikastiketta",
         "price": "14,90€",
         "tags": [
           "V"
@@ -49,13 +49,13 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Kanatagine",
+        "name": "Lammasta ja voipapuja",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Tagine ve",
-        "price": "",
+        "name": "Moussaka ve",
+        "price": "14,50€",
         "tags": []
       }
     ],
@@ -155,33 +155,18 @@
     ],
     "salve": [
       {
-        "name": "Hinta:  Lounaskeitto",
+        "name": "Hinta:  Hernekeitto",
         "price": "11,90€",
         "tags": []
       },
       {
-        "name": "Hinta:  Uunisei sitruunaisella kuorrutteella ja perunamuusial",
+        "name": "Hinta:  Kirjolohta, sienikastiketta ja yrttiperunoitagl",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Broileria vuohenjuustokastikkeella ja ranskanperunoillagl",
+        "name": "Hinta:  Linströminpihvi sipulikastikkeella ja perunamuusiagl",
         "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Vuohenjuustopastal",
-        "price": "13,50€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Kasvispyttipannugve",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Surf`n turf ja perunamuusil Paneroitu porsaanleike ja katkarapuskagen",
-        "price": "22,00€",
         "tags": []
       }
     ]
