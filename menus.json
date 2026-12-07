@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-07T23:34:25.282488+02:00",
-  "date": "7.12.",
+  "fetchedAt": "2026-12-08T01:09:06.298122+02:00",
+  "date": "8.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Silkkinen kurpitsakeitto",
+        "name": "Nepalilaisittain maustettu linssikeitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Grillattua kanaa, vuohenjuustoa ja paholaisen hilloa sekä rosmariini-paahtoperunoita",
+        "name": "Gumbo-merenelävä ja chorizo pataa sekä yrttistä villiriisiä",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Grillattu quorn filee, vuohenjuustoa ja paholaisen hilloa sekä rosmariini-paahtoperunoita",
+        "name": "Kasvis gumbo ja yrttistä villiriisiä",
         "price": "14,90€",
         "tags": []
       },
@@ -47,19 +47,99 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Kermainen savukana",
+        "name": "Tahini-kukkakaalia ja naudanlihaa",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Kookosvihannekset ve",
-        "price": "",
+        "name": "Tahini-kukkakaalia g ve",
+        "price": "14,50€",
         "tags": []
       }
     ],
     "ravintola-lonkka": [
       {
-        "name": "Päivän lounaslista puuttuu palvelusta",
+        "name": "Burgundinpataa naudan etuselästä fi, perunamuusia, hillosipulia, sieniä ja hapankermaa",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Falafelia, paahdettua munakoisoa, tomaattikastiketta",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Jalapeno-juustohampurilainen",
+        "price": "18,50€",
+        "tags": []
+      },
+      {
+        "name": "Viikon lounaspihvit",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Naudan flank steak 200g",
+        "price": "25,00€",
+        "tags": []
+      },
+      {
+        "name": "Naudan sisäfilepihvi 180g",
+        "price": "43,00€",
+        "tags": []
+      },
+      {
+        "name": "Hieho ulkofile fi 250g",
+        "price": "48,00€",
+        "tags": []
+      },
+      {
+        "name": "Marmori entrecote 300g",
+        "price": "57,00€",
+        "tags": []
+      },
+      {
+        "name": "Valitse lisuke",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Ranskalaiset ja ketsuppi",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Vihersalaatti",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Perunamuusia",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Valitse kastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Tumma paahdettu valkosipulikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Dijon- pippurikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Punainen chimichurri",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Burgundinkastiketta",
         "price": "",
         "tags": []
       }
@@ -78,12 +158,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Fish & chips, ranskalaisia perunoita ja aiolial",
+        "name": "Hinta:  Paneroitua turskaa, sitruunavoikastike ja perunamuusial",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Häränlihastroganoff ja perunamuusigl",
+        "name": "Hinta:  Bratwurstia, hapankaalia ja perunamuusiagl",
         "price": "14,00€",
         "tags": []
       },
