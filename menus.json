@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-08T23:30:00.527645+02:00",
-  "date": "8.12.",
+  "fetchedAt": "2026-12-09T00:13:09.446891+02:00",
+  "date": "9.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Nepalilaisittain maustettu linssikeitto",
+        "name": "Kermainen sienikeitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Gumbo-merenelävä ja chorizo pataa sekä yrttistä villiriisiä",
+        "name": "Punaviinissä haudutettua kanaa, sieniä ja sipulia, tarjoillaan juuresmuhennoksen kanssa",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Kasvis gumbo ja yrttistä villiriisiä",
+        "name": "Paistettua oumph!ia, sieniä ja sipulia sekä punaviini-balsamico katiketta, tarjoillaan juuresmuhennoksen kanssa",
         "price": "14,90€",
         "tags": []
       },
@@ -47,13 +47,13 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Tahini-kukkakaalia ja naudanlihaa",
+        "name": "Punainen kanacurry",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Tahini-kukkakaalia g ve",
-        "price": "14,50€",
+        "name": "Munakoisoa tomaatti-basilikakastikkeessa g ve",
+        "price": "",
         "tags": []
       }
     ],
@@ -158,12 +158,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Paneroitua turskaa, sitruunavoikastike ja perunamuusial",
+        "name": "Hinta:  Smetanainen uunisei ja perunamuusigl",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Bratwurstia, hapankaalia ja perunamuusiagl",
+        "name": "Hinta:",
         "price": "14,00€",
         "tags": []
       },
