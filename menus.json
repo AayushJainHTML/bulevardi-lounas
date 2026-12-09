@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-09T23:28:53.890733+02:00",
-  "date": "9.12.",
+  "fetchedAt": "2026-12-10T01:13:50.558238+02:00",
+  "date": "10.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Kermainen sienikeitto",
+        "name": "Perinteinen hernekeitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Punaviinissä haudutettua kanaa, sieniä ja sipulia, tarjoillaan juuresmuhennoksen kanssa",
+        "name": "Sitruunaista limonello pastaa, marinoitua kesäkurpitsaa ja rapeaa ibericopossua",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Paistettua oumph!ia, sieniä ja sipulia sekä punaviini-balsamico katiketta, tarjoillaan juuresmuhennoksen kanssa",
+        "name": "Sitruunaista limonello pastaa, marinoitua kesäkurpitsaa ja rapeaa tofu murua",
         "price": "14,90€",
         "tags": []
       },
@@ -47,12 +47,12 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Punainen kanacurry",
+        "name": "Naudanlihaa ja voipapuja tomaattikastikkeessa",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Munakoisoa tomaatti-basilikakastikkeessa g ve",
+        "name": "Bulguria tomaattikastikkeessa ve",
         "price": "",
         "tags": []
       }
@@ -153,33 +153,18 @@
     ],
     "salve": [
       {
-        "name": "Hinta:  Lounaskeitto",
+        "name": "Hinta:  Hernekeitto",
         "price": "11,90€",
         "tags": []
       },
       {
-        "name": "Hinta:  Smetanainen uunisei ja perunamuusigl",
+        "name": "Hinta:  Kirjolohta, tartarkastiketta ja yrttiperunatgl",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:",
+        "name": "Hinta:  Metsästäjänpihvi, sienikastike ja perunamuusil",
         "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Lihapullapastal",
-        "price": "13,50€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Metsäsienikääryle ja perunamuusigve",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Porsaanleike, choron-kastike ja ranskanperunatl",
-        "price": "22,00€",
         "tags": []
       }
     ]
