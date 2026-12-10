@@ -1,24 +1,26 @@
 {
-  "fetchedAt": "2026-12-10T03:17:41.908481+02:00",
-  "date": "10.12.",
+  "fetchedAt": "2026-12-11T01:16:57.733616+02:00",
+  "date": "11.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Perinteinen hernekeitto",
+        "name": "Palsternakka-persilja keitto",
         "price": "12,90€",
         "tags": [
           "V"
         ]
       },
       {
-        "name": "Sitruunaista limonello pastaa, marinoitua kesäkurpitsaa ja rapeaa ibericopossua",
+        "name": "Vietnamilaisia kana baoja-pikkelöityä kaalia, kurkkua, seesam-majoneesi, tuoreita yrttejä ja chiliä",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Sitruunaista limonello pastaa, marinoitua kesäkurpitsaa ja rapeaa tofu murua",
+        "name": "Vietnamilaisia pulled tofu baoja-pikkelöityä kaalia, kurkkua, seesam-majoneesi, tuoreita yrttejä ja chiliä",
         "price": "14,90€",
-        "tags": []
+        "tags": [
+          "V"
+        ]
       },
       {
         "name": "Ankka confit, risotto milanese ja tummaa timjamikastiketta",
@@ -47,13 +49,13 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Naudanlihaa ja voipapuja tomaattikastikkeessa",
-        "price": "14,50€",
+        "name": "Fridfay grill fiesta: hiiligrillattua kanaa",
+        "price": "15,50€",
         "tags": []
       },
       {
-        "name": "Bulguria tomaattikastikkeessa ve",
-        "price": "",
+        "name": "Friday grill fiesta: grillattuja kasviksia g ve",
+        "price": "15,50€",
         "tags": []
       }
     ],
@@ -153,18 +155,33 @@
     ],
     "salve": [
       {
-        "name": "Hinta:  Hernekeitto",
+        "name": "Hinta:  Lounaskeitto",
         "price": "11,90€",
         "tags": []
       },
       {
-        "name": "Hinta:  Kirjolohta, tartarkastiketta ja yrttiperunatgl",
+        "name": "Hinta:  Pariloidut muikut, tilli-kurkkukastike ja perunamuusil",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Metsästäjänpihvi, sienikastike ja perunamuusil",
+        "name": "Hinta:  Karjalanpaistia ja perunamuusiagl",
         "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Lihapullapastal",
+        "price": "13,50€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Metsäsienikääryle ja perunamuusigve",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Porsaanleike, choron-kastike ja ranskanperunatl",
+        "price": "22,00€",
         "tags": []
       }
     ]
