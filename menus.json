@@ -1,13 +1,187 @@
 {
-  "fetchedAt": "2026-12-12T05:57:50.615228+02:00",
-  "date": "12.12.",
+  "fetchedAt": "2026-12-15T04:24:23.387225+02:00",
+  "date": "15.12.",
   "menus": {
-    "southpark": [],
-    "sodexo-kiltakellari": [],
-    "ravintola-brod-punavuori": [],
-    "levant-bulevardi": [],
-    "ravintola-lonkka": [],
-    "mekong": [],
-    "salve": []
+    "southpark": [
+      {
+        "name": "Broccoli ja misokeitto m g kala",
+        "price": "12,90€",
+        "tags": []
+      },
+      {
+        "name": "Bbq possua, coleslaw, muhennettua maissia ja bataatti lohkoja",
+        "price": "14,90€",
+        "tags": []
+      },
+      {
+        "name": "Bbq tofua, coleslaw, muhennettua maissia ja bataatti lohkoja",
+        "price": "14,90€",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Southparkin fish´n´chips- olut kuorrutettua kummeliturskaa, talon ranskalaisia, tartarkastiketta ja muhennettua hernettä",
+        "price": "16,90€",
+        "tags": []
+      },
+      {
+        "name": "Paistettu naudanmaksa pihvi, karamellisoitua sipulia, polentaa ja salviaa",
+        "price": "16,90€",
+        "tags": []
+      }
+    ],
+    "sodexo-kiltakellari": [
+      {
+        "name": "Katso päivän lounaslista ravintolan sivuilta!",
+        "price": "",
+        "tags": []
+      }
+    ],
+    "ravintola-brod-punavuori": [
+      {
+        "name": "Katso päivän lounaslista ravintolan sivuilta!",
+        "price": "",
+        "tags": []
+      }
+    ],
+    "levant-bulevardi": [
+      {
+        "name": "Naudanlihapata",
+        "price": "14,50€",
+        "tags": []
+      },
+      {
+        "name": "Tagine ve",
+        "price": "",
+        "tags": []
+      }
+    ],
+    "ravintola-lonkka": [
+      {
+        "name": "Paistettua teriyakilohta, höyrytettyä riisiä, avokadoa ja valkosipulikurkkua",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Pasta arrabiataa, mozzarellaa ja basilikaa",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Aioli- juustoburger",
+        "price": "18,50€",
+        "tags": []
+      },
+      {
+        "name": "Viikon lounaspihvit",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Naudan flank steak 200g",
+        "price": "25,00€",
+        "tags": []
+      },
+      {
+        "name": "Naudan sisäfilepihvi 180g",
+        "price": "43,00€",
+        "tags": []
+      },
+      {
+        "name": "Hieho ulkofile fi 250g",
+        "price": "48,00€",
+        "tags": []
+      },
+      {
+        "name": "Marmori entrecote 300g",
+        "price": "57,00€",
+        "tags": []
+      },
+      {
+        "name": "Valitse lisuke",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Ranskalaiset ja ketsuppi",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Vihersalaatti",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Höyrytettyä riisiä ja valkosipulikurkkuja",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Valitse kastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Tumma paahdettu valkosipulikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Dijon- pippurikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Punainen chimichurri",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Teriyaki- kastike",
+        "price": "",
+        "tags": []
+      }
+    ],
+    "mekong": [
+      {
+        "name": "Katso päivän lounaslista ravintolan sivuilta!",
+        "price": "",
+        "tags": []
+      }
+    ],
+    "salve": [
+      {
+        "name": "Hinta:  Lounaskeitto",
+        "price": "11,90€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Silakkapihvit, pinaattikastike ja perunamuusil",
+        "price": "14,60€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Lihakaalilaatikko ja puolukkahillogl",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Katkarapupastal",
+        "price": "13,50€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Vegemaggara, ranskanperunat ja aioligve",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Metsästäjänleike, sienikastiketta ja perunamuusial",
+        "price": "22,00€",
+        "tags": []
+      }
+    ]
   }
 }
