@@ -1,20 +1,22 @@
 {
-  "fetchedAt": "2026-12-15T10:18:48.427338+02:00",
-  "date": "15.12.",
+  "fetchedAt": "2026-12-16T04:30:26.698631+02:00",
+  "date": "16.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Broccoli ja misokeitto m g kala",
+        "name": "Paahteinen valkosipulikeitto",
         "price": "12,90€",
-        "tags": []
+        "tags": [
+          "V"
+        ]
       },
       {
-        "name": "Bbq possua, coleslaw, muhennettua maissia ja bataatti lohkoja",
+        "name": "Kanaa cordon bleu, perunamuhennosta ja valkosipulivoilla maustettuja vihreitä papuja sekä dijon majoseeni",
         "price": "14,90€",
         "tags": []
       },
       {
-        "name": "Bbq tofua, coleslaw, muhennettua maissia ja bataatti lohkoja",
+        "name": "Rapea soijaleike, perunamuhennosta ja valkosipulivoilla maustettuja vihreitä papuja sekä dijon majoneesi",
         "price": "14,90€",
         "tags": [
           "V"
@@ -47,12 +49,12 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Naudanlihapata",
+        "name": "Lammasta ja okraa",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Tagine ve",
+        "name": "Teriyaki-kasvikset g ve",
         "price": "",
         "tags": []
       }
@@ -158,12 +160,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Silakkapihvit, pinaattikastike ja perunamuusil",
+        "name": "Hinta:  Uunisei juustokastikkeella ja perunamuusillagl",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Lihakaalilaatikko ja puolukkahillogl",
+        "name": "Hinta:",
         "price": "14,00€",
         "tags": []
       },
