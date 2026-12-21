@@ -1,35 +1,11 @@
 {
-  "fetchedAt": "2026-12-18T18:37:16.051098+02:00",
-  "date": "18.12.",
+  "fetchedAt": "2026-12-21T17:55:34.550341+02:00",
+  "date": "21.12.",
   "menus": {
     "southpark": [
       {
-        "name": "Kermaista mustajuurikeittoa",
-        "price": "12,90€",
-        "tags": [
-          "V"
-        ]
-      },
-      {
-        "name": "Asado taco- grillattua naudan lihaa, salsa verde, creme fraiche, paistettua sipulia ja paprikaa sekä lime slaw",
-        "price": "14,90€",
-        "tags": []
-      },
-      {
-        "name": "Oumph! taco-paistettua oumphia, salsa verde, crema fraiche, paistettua sipulia ja paprikaa sekä lime slaw l g , veg",
-        "price": "14,90€",
-        "tags": [
-          "V"
-        ]
-      },
-      {
-        "name": "Southparkin fish´n´chips- olut kuorrutettua kummeliturskaa, talon ranskalaisia, tartarkastiketta ja muhennettua hernettä",
-        "price": "16,90€",
-        "tags": []
-      },
-      {
-        "name": "Paistettu naudanmaksa pihvi, karamellisoitua sipulia, polentaa ja salviaa",
-        "price": "16,90€",
+        "name": "Ravintolamme on tänään suljettu",
+        "price": "",
         "tags": []
       }
     ],
@@ -49,99 +25,19 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Fridfay grill fiesta: hiiligrillattua kanaa",
-        "price": "15,50€",
+        "name": "Kermainen savukana",
+        "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Friday grill fiesta: grillattuja kasviksia g ve",
-        "price": "15,50€",
+        "name": "Punainen kasviscurry g ve",
+        "price": "14,50€",
         "tags": []
       }
     ],
     "ravintola-lonkka": [
       {
-        "name": "Paistettua teriyakilohta, höyrytettyä riisiä, avokadoa ja valkosipulikurkkua",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Pasta arrabiataa, mozzarellaa ja basilikaa",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Aioli- juustoburger",
-        "price": "18,50€",
-        "tags": []
-      },
-      {
-        "name": "Viikon lounaspihvit",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Naudan flank steak 200g",
-        "price": "25,00€",
-        "tags": []
-      },
-      {
-        "name": "Naudan sisäfilepihvi 180g",
-        "price": "43,00€",
-        "tags": []
-      },
-      {
-        "name": "Hieho ulkofile fi 250g",
-        "price": "48,00€",
-        "tags": []
-      },
-      {
-        "name": "Marmori entrecote 300g",
-        "price": "57,00€",
-        "tags": []
-      },
-      {
-        "name": "Valitse lisuke",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Ranskalaiset ja ketsuppi",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Vihersalaatti",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Höyrytettyä riisiä ja valkosipulikurkkuja",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Valitse kastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Tumma paahdettu valkosipulikastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Dijon- pippurikastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Punainen chimichurri",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Teriyaki- kastike",
+        "name": "Päivän lounaslista puuttuu palvelusta",
         "price": "",
         "tags": []
       }
@@ -160,28 +56,33 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Paneroitua kampelaa, kapriskastiketta ja kermaperunatl",
+        "name": "Hinta:  Fish & chips, ranskalaisia perunoita ja remouladekastikettal",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Kermainen pyttipannu ja kananmunagl",
+        "name": "Hinta:  Pippurihärkä ja perunamuusigl",
         "price": "14,00€",
         "tags": []
       },
       {
-        "name": "Hinta:  Katkarapupastal",
+        "name": "Hinta:  Kermainen pekonipastal",
         "price": "13,50€",
         "tags": []
       },
       {
-        "name": "Hinta:  Vegemaggara, ranskanperunat ja aioligve",
+        "name": "Hinta:  Falafelpullat, tsatsiki ja riisigve",
         "price": "14,00€",
         "tags": []
       },
       {
-        "name": "Hinta:  Metsästäjänleike, sienikastiketta ja perunamuusial",
+        "name": "Hinta:  Oopperaleike ja perunamuusil Paneroitu porsaanleike ja paistettu kananmuna",
         "price": "22,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Perinteistä lipeäkalaa, valkokastiketta",
+        "price": "14,60€",
         "tags": []
       }
     ]
