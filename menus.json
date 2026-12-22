@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T22:04:01.086149+02:00",
-  "date": "21.12.",
+  "fetchedAt": "2026-12-22T16:27:14.609727+02:00",
+  "date": "22.12.",
   "menus": {
     "southpark": [
       {
@@ -25,19 +25,99 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Kermainen savukana",
+        "name": "Naudanlihapata",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Punainen kasviscurry g ve",
-        "price": "14,50€",
+        "name": "Tagine ve",
+        "price": "",
         "tags": []
       }
     ],
     "ravintola-lonkka": [
       {
-        "name": "Päivän lounaslista puuttuu palvelusta",
+        "name": "Rapeaa turskaa, tartarkastiketta, perunamuusia ja herneitä",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Kasvispyöryköitä, perunamuusia, punaista chimichurria ja grillattua porkkanaa",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Pekonijuustohampurilainen",
+        "price": "18,50€",
+        "tags": []
+      },
+      {
+        "name": "Viikon lounaspihvit",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Naudan flank steak 200g",
+        "price": "25,00€",
+        "tags": []
+      },
+      {
+        "name": "Naudan sisäfilepihvi 180g",
+        "price": "44,00€",
+        "tags": []
+      },
+      {
+        "name": "Hieho ulkofile fi 250g",
+        "price": "48,00€",
+        "tags": []
+      },
+      {
+        "name": "Marmori entrecote 300g",
+        "price": "57,00€",
+        "tags": []
+      },
+      {
+        "name": "Valitse lisuke",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Ranskalaiset ja ketsuppi",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Vihersalaatti",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Perunamuusia ja herneitä",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Valitse kastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Tumma paahdettu valkosipulikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Dijon- pippurikastike",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Punainen chimichurri",
+        "price": "",
+        "tags": []
+      },
+      {
+        "name": "Tartarkastiketta",
         "price": "",
         "tags": []
       }
@@ -56,12 +136,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Fish & chips, ranskalaisia perunoita ja remouladekastikettal",
+        "name": "Hinta:  Paneroitua turskaa tilli-kurkkukastikkeella ja perunamuusial",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Pippurihärkä ja perunamuusigl",
+        "name": "Hinta:  Kermassa haudutettuja kaalikääryleitä ja perunamuusiagl",
         "price": "14,00€",
         "tags": []
       },
