@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T19:50:59.256780+02:00",
-  "date": "22.12.",
+  "fetchedAt": "2026-12-23T16:10:17.243209+02:00",
+  "date": "23.12.",
   "menus": {
     "southpark": [
       {
@@ -25,12 +25,12 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Naudanlihapata",
+        "name": "Lammasta ja voipapuja",
         "price": "14,50€",
         "tags": []
       },
       {
-        "name": "Tagine ve",
+        "name": "Teriyaki-kasvikset g ve",
         "price": "",
         "tags": []
       }
@@ -136,12 +136,12 @@
         "tags": []
       },
       {
-        "name": "Hinta:  Paneroitua turskaa tilli-kurkkukastikkeella ja perunamuusial",
+        "name": "Hinta:  Talon mantelikalaa ja perunamuusiagl",
         "price": "14,60€",
         "tags": []
       },
       {
-        "name": "Hinta:  Kermassa haudutettuja kaalikääryleitä ja perunamuusiagl",
+        "name": "Hinta:  Broileria choron-kastikkeella ja ranskanperunoillagl",
         "price": "14,00€",
         "tags": []
       },
@@ -158,11 +158,6 @@
       {
         "name": "Hinta:  Oopperaleike ja perunamuusil Paneroitu porsaanleike ja paistettu kananmuna",
         "price": "22,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Perinteistä lipeäkalaa, valkokastiketta",
-        "price": "14,60€",
         "tags": []
       }
     ]
