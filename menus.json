@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T19:44:54.296870+02:00",
-  "date": "23.12.",
+  "fetchedAt": "2026-12-24T16:12:12.047977+02:00",
+  "date": "24.12.",
   "menus": {
     "southpark": [
       {
@@ -25,12 +25,7 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Lammasta ja voipapuja",
-        "price": "14,50€",
-        "tags": []
-      },
-      {
-        "name": "Teriyaki-kasvikset g ve",
+        "name": "Ei lounasbuffetia - à la carte saatavilla",
         "price": "",
         "tags": []
       }
@@ -131,33 +126,8 @@
     ],
     "salve": [
       {
-        "name": "Hinta:  Lounaskeitto",
-        "price": "11,90€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Talon mantelikalaa ja perunamuusiagl",
-        "price": "14,60€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Broileria choron-kastikkeella ja ranskanperunoillagl",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Kermainen pekonipastal",
-        "price": "13,50€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Falafelpullat, tsatsiki ja riisigve",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Oopperaleike ja perunamuusil Paneroitu porsaanleike ja paistettu kananmuna",
-        "price": "22,00€",
+        "name": "Päivän lounaslista puuttuu palvelusta",
+        "price": "",
         "tags": []
       }
     ]
