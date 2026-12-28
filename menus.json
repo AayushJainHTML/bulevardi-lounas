@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T19:29:40.097594+02:00",
-  "date": "25.12.",
+  "fetchedAt": "2026-12-28T19:03:55.972803+02:00",
+  "date": "28.12.",
   "menus": {
     "southpark": [
       {
@@ -25,94 +25,19 @@
     ],
     "levant-bulevardi": [
       {
-        "name": "Ei lounasbuffetia - à la carte saatavilla",
+        "name": "Kermaista kanacurrya",
+        "price": "14,50€",
+        "tags": []
+      },
+      {
+        "name": "Kookosvihannekset ve",
         "price": "",
         "tags": []
       }
     ],
     "ravintola-lonkka": [
       {
-        "name": "Rapeaa turskaa, tartarkastiketta, perunamuusia ja herneitä",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Kasvispyöryköitä, perunamuusia, punaista chimichurria ja grillattua porkkanaa",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Pekonijuustohampurilainen",
-        "price": "18,50€",
-        "tags": []
-      },
-      {
-        "name": "Viikon lounaspihvit",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Naudan flank steak 200g",
-        "price": "25,00€",
-        "tags": []
-      },
-      {
-        "name": "Naudan sisäfilepihvi 180g",
-        "price": "44,00€",
-        "tags": []
-      },
-      {
-        "name": "Hieho ulkofile fi 250g",
-        "price": "48,00€",
-        "tags": []
-      },
-      {
-        "name": "Marmori entrecote 300g",
-        "price": "57,00€",
-        "tags": []
-      },
-      {
-        "name": "Valitse lisuke",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Ranskalaiset ja ketsuppi",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Vihersalaatti",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Perunamuusia ja herneitä",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Valitse kastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Tumma paahdettu valkosipulikastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Dijon- pippurikastike",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Punainen chimichurri",
-        "price": "",
-        "tags": []
-      },
-      {
-        "name": "Tartarkastiketta",
+        "name": "Katso päivän lounaslista ravintolan sivuilta!",
         "price": "",
         "tags": []
       }
@@ -126,8 +51,33 @@
     ],
     "salve": [
       {
-        "name": "Päivän lounaslista puuttuu palvelusta",
-        "price": "",
+        "name": "Hinta:  Lounaskeitto",
+        "price": "11,90€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Päivän kala, ranskalaisia perunoita ja currymajoneesil",
+        "price": "14,60€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Vuohenjuustopastal",
+        "price": "13,50€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Kasvispyttipannugve",
+        "price": "14,00€",
+        "tags": []
+      },
+      {
+        "name": "Hinta:  Surf`n turf ja perunamuusil Paneroitu porsaanleike ja katkarapuskagen",
+        "price": "22,00€",
         "tags": []
       }
     ]
