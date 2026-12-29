@@ -1,85 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T23:22:34.859660+02:00",
-  "date": "28.12.",
+  "fetchedAt": "2026-12-29T17:17:47.636410+02:00",
+  "date": "29.12.",
   "menus": {
-    "southpark": [
-      {
-        "name": "Ravintolamme on tänään suljettu",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "sodexo-kiltakellari": [
-      {
-        "name": "Katso päivän lounaslista ravintolan sivuilta!",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "ravintola-brod-punavuori": [
-      {
-        "name": "Katso päivän lounaslista ravintolan sivuilta!",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "levant-bulevardi": [
-      {
-        "name": "Kermaista kanacurrya",
-        "price": "14,50€",
-        "tags": []
-      },
-      {
-        "name": "Kookosvihannekset ve",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "ravintola-lonkka": [
-      {
-        "name": "Katso päivän lounaslista ravintolan sivuilta!",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "mekong": [
-      {
-        "name": "Katso päivän lounaslista ravintolan sivuilta!",
-        "price": "",
-        "tags": []
-      }
-    ],
-    "salve": [
-      {
-        "name": "Hinta:  Lounaskeitto",
-        "price": "11,90€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Päivän kala, ranskalaisia perunoita ja currymajoneesil",
-        "price": "14,60€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Vuohenjuustopastal",
-        "price": "13,50€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Kasvispyttipannugve",
-        "price": "14,00€",
-        "tags": []
-      },
-      {
-        "name": "Hinta:  Surf`n turf ja perunamuusil Paneroitu porsaanleike ja katkarapuskagen",
-        "price": "22,00€",
-        "tags": []
-      }
-    ]
+    "southpark": [],
+    "sodexo-kiltakellari": [],
+    "ravintola-brod-punavuori": [],
+    "levant-bulevardi": [],
+    "ravintola-lonkka": [],
+    "mekong": [],
+    "salve": []
   }
 }
